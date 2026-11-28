@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Komp Contabilidade | Contabilidade e consultoria tributária em Bady Bassitt-SP</title>
+        <meta
+            name="description"
+            content="Komp, a sua contabilidade favorita. Abertura de empresas, MEI, Simples Nacional, folha de pagamento e consultoria tributária em Bady Bassitt-SP. CRC 2SP049106.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap"
+            rel="stylesheet">
+        <style>
+            /* Cores, fontes e medidas */
+            :root {
+                --vinho: #5D0F10;
+                --rubi: #841716;
+                --cafe: #4E1C10;
+                --ouro: #D29D0B;
+                --ouro-claro: #F1D454;
+                --ouro-suave: #FBEDB0;
+                --creme: #FCF5E8;
+                --branco: #fff;
+                --serif: 'Fraunces', Georgia, serif;
+                --sans: 'Figtree', system-ui, sans-serif;
+                --raio: 24px;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+            }
+
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 84px;
+            }
+
+            body {
+                font: 400 17px/1.65 var(--sans);
+                color: var(--cafe);
+                background: var(--creme);
+                -webkit-font-smoothing: antialiased;
+            }
+
+            img, svg {
+                display: block;
+                max-width: 100%;
+            }
+
+            a {
+                color: inherit;
+            }
+
+            :focus-visible {
+                outline: 3px solid var(--ouro);
+                outline-offset: 3px;
+                border-radius: 6px;
+            }
+
+            .wrap {
+                width: min(1160px, 100% - 40px);
+                margin-inline: auto;
+            }
+
+            h1, h2, h3, h4 {
+                font-family: var(--serif);
+                font-weight: 600;
+                line-height: 1.12;
+                letter-spacing: -0.02em;
+            }
+
+            h2 {
+                font-size: clamp(2rem, 4.6vw, 3.2rem);
+                max-width: 18ch;
+            }
+
+            .lead {
+                font-size: 1.15rem;
+                max-width: 56ch;
+            }
+
+            section {
+                padding: clamp(64px, 9vw, 120px) 0;
+            }
+
+            /* Botões */
+            .btn {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                padding: 15px 28px;
+                border-radius: 999px;
+                border: 2px solid transparent;
+                font: 600 1rem var(--sans);
+                text-decoration: none;
+                cursor: pointer;
+                transition: transform 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+            }
+
+            .btn:hover {
+                transform: translateY(-2px);
+            }
+
+            .btn-ouro {
+                background: var(--ouro-claro);
+                color: var(--vinho);
+            }
+
+            .btn-ouro:hover {
+                background: var(--branco);
+            }
+
+            .btn-borda {
+                border-color: rgba(252, 245, 232, 0.5);
+                color: var(--creme);
+            }
+
+            .btn-borda:hover {
+                border-color: var(--ouro-claro);
+                color: var(--ouro-claro);
+            }
+
+            .btn-vinho {
+                background: var(--rubi);
+                color: var(--creme);
+            }
+
+            .btn-vinho:hover {
+                background: var(--vinho);
+            }
+
+            /* Navegação */
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 50;
+                background: rgba(252, 245, 232, 0.86);
+                backdrop-filter: blur(14px);
+                -webkit-backdrop-filter: blur(14px);
+                border-bottom: 1px solid rgba(78, 28, 16, 0.1);
+            }
+
+            .nav {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                height: 72px;
+                gap: 20px;
+            }
+
+            .logo {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                text-decoration: none;
+            }
+
+            .logo b {
+                display: grid;
+                place-items: center;
+                width: 42px;
+                height: 42px;
+                border-radius: 14px;
+                background: var(--vinho);
+                color: var(--ouro-claro);
+                font: 700 1.5rem var(--serif);
+            }
+
+            .logo span {
+                font: 600 1.2rem var(--serif);
+                line-height: 1.1;
+            }
+
+            .logo small {
+                display: block;
+                font: 400 0.78rem var(--sans);
+                opacity: 0.7;
+            }
+
+            .menu {
+                display: flex;
+                align-items: center;
+                gap: 28px;
+            }
+
+            .menu a:not(.btn) {
+                text-decoration: none;
+                font-weight: 500;
+                font-size: 0.98rem;
+                opacity: 0.85;
+            }
+
+            .menu a:not(.btn):hover {
+                opacity: 1;
+                color: var(--rubi);
+            }
+
+            .menu .btn {
+                padding: 11px 22px;
+                font-size: 0.95rem;
+            }
+
+            .burger {
+                display: none;
+                padding: 8px;
+                color: var(--vinho);
+                cursor: pointer;
+            }
+
+            .burger-toggle {
+                display: none;
+            }
+
+            /* Hero */
+            .hero {
+                background: radial-gradient(900px 500px at 85% 0%, rgba(210, 157, 11, 0.28), transparent 60%), linear-gradient(160deg, var(--vinho), var(--cafe));
+                color: var(--creme);
+                border-radius: 0 0 48px 48px;
+                padding: clamp(56px, 8vw, 104px) 0 clamp(64px, 9vw, 112px);
+            }
+
+            .hero .wrap {
+                display: grid;
+                grid-template-columns: 1.25fr 0.75fr;
+                gap: 56px;
+                align-items: center;
+            }
+
+            .hero h1 {
+                font-size: clamp(2.6rem, 6.4vw, 5rem);
+                margin-bottom: 22px;
+            }
+
+            .hero .lead {
+                color: rgba(252, 245, 232, 0.85);
+                margin-bottom: 34px;
+            }
+
+            .hero .acoes {
+                display: flex;
+                gap: 14px;
+                flex-wrap: wrap;
+            }
+
+            .hero h1, .hero .lead, .hero .acoes, .ficha {
+                animation: entra 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+            }
+
+            .hero .lead {
+                animation-delay: 0.1s;
+            }
+
+            .hero .acoes {
+                animation-delay: 0.2s;
+            }
+
+            .ficha {
+                animation-delay: 0.3s;
+            }
+
+            @keyframes entra {
+                from {
+                    opacity: 0;
+                    transform: translateY(24px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: none;
+                }
+            }
+
+            .ficha {
+                background: var(--creme);
+                color: var(--cafe);
+                border-radius: var(--raio);
+                padding: 30px;
+                display: grid;
+                gap: 22px;
+                box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.5);
+            }
+
+            .ficha h3 {
+                font-size: 1.25rem;
+            }
+
+            .ficha dl {
+                display: grid;
+                gap: 16px;
+            }
+
+            .ficha dt {
+                font-size: 0.85rem;
+                font-weight: 600;
+                color: var(--rubi);
+            }
+
+            .ficha dd {
+                font-size: 1rem;
+            }
+
+            .ficha a {
+                font-weight: 600;
+            }
+
+            /* Faixa de valores */
+            .valores {
+                padding: clamp(48px, 6vw, 72px) 0 0;
+            }
+
+            .valores ul {
+                list-style: none;
+                padding: 0;
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 28px;
+            }
+
+            .valores li {
+                border-left: 3px solid var(--ouro);
+                padding-left: 18px;
+            }
+
+            .valores h3 {
+                font-size: 1.15rem;
+                margin-bottom: 6px;
+            }
+
+            .valores p {
+                font-size: 0.95rem;
+                opacity: 0.8;
+            }
+
+            /* Serviços (bento) */
+            .titulo {
+                display: grid;
+                gap: 14px;
+                margin-bottom: 48px;
+            }
+
+            .bento {
+                display: grid;
+                grid-template-columns: repeat(6, 1fr);
+                gap: 18px;
+            }
+
+            .card {
+                background: var(--branco);
+                border-radius: var(--raio);
+                padding: 32px;
+                border: 1px solid rgba(78, 28, 16, 0.08);
+                transition: transform 0.25s, box-shadow 0.25s;
+            }
+
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 24px 40px -24px rgba(93, 15, 16, 0.35);
+            }
+
+            .card h3 {
+                font-size: 1.5rem;
+                margin-bottom: 12px;
+            }
+
+            .card p {
+                font-size: 0.98rem;
+                opacity: 0.85;
+            }
+
+            .card.g {
+                grid-column: span 3;
+            }
+
+            .card.destaque {
+                background: var(--rubi);
+                color: var(--creme);
+                border: 0;
+            }
+
+            .card.destaque p {
+                opacity: 0.9;
+            }
+
+            .card.ouro {
+                background: var(--ouro-suave);
+                border: 0;
+            }
+
+            .icone {
+                display: grid;
+                place-items: center;
+                width: 48px;
+                height: 48px;
+                border-radius: 14px;
+                background: var(--ouro-suave);
+                color: var(--rubi);
+                margin-bottom: 22px;
+            }
+
+            .destaque .icone {
+                background: rgba(252, 245, 232, 0.14);
+                color: var(--ouro-claro);
+            }
+
+            .ouro .icone {
+                background: var(--branco);
+            }
+
+            /* Seu momento (abas) */
+            #momento {
+                padding-top: 0;
+            }
+
+            .momento {
+                position: relative;
+                background: var(--ouro-suave);
+                border-radius: 48px;
+                padding: clamp(28px, 5vw, 64px);
+            }
+
+            .momento .tabs {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 28px 0 40px;
+            }
+
+            .rad {
+                position: absolute;
+                width: 1px;
+                height: 1px;
+                opacity: 0;
+                overflow: hidden;
+            }
+
+            .tabs label {
+                display: block;
+                padding: 11px 22px;
+                border-radius: 999px;
+                border: 2px solid var(--cafe);
+                background: transparent;
+                color: var(--cafe);
+                font: 600 0.98rem var(--sans);
+                cursor: pointer;
+                transition: background 0.2s, color 0.2s;
+            }
+
+            #m-abrir:checked ~ .tabs label[for="m-abrir"],
+            #m-mei:checked ~ .tabs label[for="m-mei"],
+            #m-simples:checked ~ .tabs label[for="m-simples"],
+            #m-presumido:checked ~ .tabs label[for="m-presumido"] {
+                background: var(--cafe);
+                color: var(--creme);
+            }
+
+            #m-abrir:focus-visible ~ .tabs label[for="m-abrir"],
+            #m-mei:focus-visible ~ .tabs label[for="m-mei"],
+            #m-simples:focus-visible ~ .tabs label[for="m-simples"],
+            #m-presumido:focus-visible ~ .tabs label[for="m-presumido"] {
+                outline: 3px solid var(--ouro);
+                outline-offset: 3px;
+            }
+
+            .painel {
+                display: none;
+                grid-template-columns: 1.3fr 0.7fr;
+                gap: 36px;
+                align-items: stretch;
+            }
+
+            #m-abrir:checked ~ .paineis #pn-abrir,
+            #m-mei:checked ~ .paineis #pn-mei,
+            #m-simples:checked ~ .paineis #pn-simples,
+            #m-presumido:checked ~ .paineis #pn-presumido {
+                display: grid;
+            }
+
+            .painel h3 {
+                font-size: clamp(1.5rem, 3vw, 2.1rem);
+                margin-bottom: 14px;
+            }
+
+            .painel ul {
+                list-style: none;
+                padding: 0;
+                margin-top: 20px;
+                display: grid;
+                gap: 10px;
+            }
+
+            .painel li {
+                display: flex;
+                gap: 12px;
+                align-items: flex-start;
+            }
+
+            .painel li::before {
+                content: "";
+                flex: none;
+                width: 20px;
+                height: 20px;
+                margin-top: 3px;
+                border-radius: 50%;
+                background: var(--rubi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23FCF5E8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;
+            }
+
+            .foco {
+                background: var(--branco);
+                border-radius: var(--raio);
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                gap: 24px;
+            }
+
+            .foco strong {
+                display: block;
+                font: 600 1.7rem/1.2 var(--serif);
+                margin-bottom: 10px;
+            }
+
+            .foco p {
+                font-size: 0.95rem;
+                opacity: 0.85;
+            }
+
+            /* Credenciais */
+            .cred {
+                background: var(--vinho);
+                color: var(--creme);
+            }
+
+            .cred ul {
+                list-style: none;
+                padding: 0;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 18px;
+            }
+
+            .cred li {
+                border: 1px solid rgba(241, 212, 84, 0.3);
+                border-radius: var(--raio);
+                padding: 30px;
+            }
+
+            .cred svg {
+                color: var(--ouro-claro);
+                margin-bottom: 18px;
+            }
+
+            .cred h3 {
+                font-size: 1.35rem;
+                margin-bottom: 8px;
+            }
+
+            .cred p {
+                opacity: 0.85;
+                font-size: 0.98rem;
+            }
+
+            .cred a {
+                color: var(--ouro-claro);
+                font-weight: 600;
+            }
+
+            /* FAQ */
+            .faq {
+                display: grid;
+                gap: 12px;
+                max-width: 860px;
+            }
+
+            .faq details {
+                background: var(--branco);
+                border-radius: 20px;
+                border: 1px solid rgba(78, 28, 16, 0.08);
+                padding: 0 26px;
+            }
+
+            .faq summary {
+                list-style: none;
+                cursor: pointer;
+                display: flex;
+                justify-content: space-between;
+                gap: 20px;
+                align-items: center;
+                padding: 22px 0;
+                font: 600 1.2rem/1.3 var(--serif);
+            }
+
+            .faq summary::-webkit-details-marker {
+                display: none;
+            }
+
+            .faq summary::after {
+                content: "+";
+                flex: none;
+                display: grid;
+                place-items: center;
+                width: 34px;
+                height: 34px;
+                border-radius: 50%;
+                background: var(--ouro-suave);
+                color: var(--rubi);
+                font: 500 1.4rem var(--sans);
+                transition: transform 0.25s;
+            }
+
+            .faq details[open] summary::after {
+                transform: rotate(45deg);
+            }
+
+            .faq p {
+                padding: 0 0 24px;
+                opacity: 0.88;
+                max-width: 64ch;
+            }
+
+            /* Contato */
+            .contato {
+                background: linear-gradient(160deg, var(--rubi), var(--vinho));
+                color: var(--creme);
+                border-radius: 48px 48px 0 0;
+                padding-bottom: clamp(64px, 9vw, 112px);
+            }
+
+            .contato .wrap {
+                display: grid;
+                grid-template-columns: 0.85fr 1.15fr;
+                gap: 56px;
+                align-items: start;
+            }
+
+            .contato .lead {
+                margin: 16px 0 30px;
+                opacity: 0.9;
+            }
+
+            .canais {
+                display: grid;
+                gap: 14px;
+                margin-bottom: 30px;
+            }
+
+            .canal {
+                display: grid;
+                justify-items: center;
+                text-align: center;
+                gap: 4px;
+                padding: 26px 20px;
+                border: 1px solid rgba(241, 212, 84, 0.45);
+                border-radius: var(--raio);
+                background: rgba(78, 28, 16, 0.45);
+                text-decoration: none;
+                transition: border-color 0.2s, transform 0.2s;
+            }
+
+            .canal:hover {
+                border-color: var(--ouro-claro);
+                transform: translateY(-2px);
+            }
+
+            .canal svg {
+                color: var(--ouro-claro);
+                margin-bottom: 8px;
+            }
+
+            .canal b {
+                font: 600 1.3rem var(--serif);
+                color: var(--ouro-claro);
+            }
+
+            .canal span {
+                font-size: 0.98rem;
+            }
+
+            .canal em {
+                font-style: normal;
+                font-weight: 600;
+                font-size: 0.88rem;
+                color: var(--ouro-claro);
+                margin-top: 6px;
+            }
+
+            .dados {
+                display: grid;
+                gap: 14px;
+                font-size: 0.98rem;
+            }
+
+            .dados b {
+                display: block;
+                color: var(--ouro-claro);
+                font-weight: 600;
+                font-size: 0.88rem;
+            }
+
+            .atalhos {
+                background: var(--creme);
+                color: var(--cafe);
+                border-radius: var(--raio);
+                padding: clamp(24px, 4vw, 40px);
+                display: grid;
+                gap: 14px;
+            }
+
+            .atalhos h3 {
+                font-size: 1.6rem;
+            }
+
+            .atalhos p {
+                font-size: 0.98rem;
+                opacity: 0.85;
+                margin-bottom: 6px;
+            }
+
+            .assunto {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 16px;
+                padding: 16px 20px;
+                border-radius: 14px;
+                border: 2px solid rgba(78, 28, 16, 0.15);
+                background: var(--branco);
+                font-weight: 600;
+                text-decoration: none;
+                transition: border-color 0.2s, transform 0.2s;
+            }
+
+            .assunto:hover {
+                border-color: var(--ouro);
+                transform: translateY(-2px);
+            }
+
+            .assunto em {
+                font-style: normal;
+                color: var(--rubi);
+            }
+
+            footer {
+                background: var(--cafe);
+                color: rgba(252, 245, 232, 0.8);
+                padding: 44px 0;
+                font-size: 0.92rem;
+            }
+
+            footer .wrap {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px 40px;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            footer .logo b {
+                background: var(--ouro-claro);
+                color: var(--vinho);
+            }
+
+            footer .logo span {
+                color: var(--creme);
+            }
+
+            footer .logo small {
+                opacity: 0.75;
+            }
+
+            .zap {
+                position: fixed;
+                right: 20px;
+                bottom: 20px;
+                z-index: 40;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                padding: 14px 20px;
+                border-radius: 999px;
+                background: var(--ouro-claro);
+                color: var(--vinho);
+                font-weight: 700;
+                text-decoration: none;
+                box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.45);
+                transition: transform 0.2s;
+            }
+
+            .zap:hover {
+                transform: translateY(-3px);
+            }
+
+            @media (max-width: 900px) {
+                .burger {
+                    display: block;
+                }
+
+                .burger-toggle {
+                    display: block;
+                    position: absolute;
+                    top: 15px;
+                    right: 20px;
+                    width: 42px;
+                    height: 42px;
+                    margin: 0;
+                    opacity: 0;
+                    cursor: pointer;
+                    z-index: 2;
+                }
+
+                .burger-toggle:focus-visible + .burger {
+                    outline: 3px solid var(--ouro);
+                    outline-offset: 3px;
+                    border-radius: 6px;
+                }
+
+                .menu {
+                    display: none;
+                    position: absolute;
+                    top: 72px;
+                    left: 0;
+                    right: 0;
+                    flex-direction: column;
+                    align-items: stretch;
+                    gap: 0;
+                    background: var(--creme);
+                    padding: 12px 20px 24px;
+                    border-bottom: 1px solid rgba(78, 28, 16, 0.1);
+                }
+
+                .burger-toggle:checked ~ .menu {
+                    display: flex;
+                }
+
+                .menu a:not(.btn) {
+                    padding: 14px 0;
+                    border-bottom: 1px solid rgba(78, 28, 16, 0.08);
+                }
+
+                .menu .btn {
+                    margin-top: 16px;
+                }
+
+                .hero .wrap, .painel, .contato .wrap {
+                    grid-template-columns: 1fr;
+                }
+
+                .valores ul {
+                    grid-template-columns: 1fr 1fr;
+                }
+
+                .card.g {
+                    grid-column: span 6;
+                }
+
+                .cred ul {
+                    grid-template-columns: 1fr;
+                }
+
+                .zap span {
+                    display: none;
+                }
+
+                .zap {
+                    padding: 15px;
+                }
+            }
+
+            @media (max-width: 520px) {
+                .valores ul {
+                    grid-template-columns: 1fr;
+                }
+
+                .hero {
+                    border-radius: 0 0 32px 32px;
+                }
+
+                .momento, .contato {
+                    border-radius: 32px;
+                }
+
+                .contato {
+                    border-radius: 32px 32px 0 0;
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                * {
+                    animation: none !important;
+                    transition: none !important;
+                    scroll-behavior: auto !important;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Cabeçalho -->
+        <header>
+            <div class="wrap nav">
+                <a href="#inicio" class="logo" aria-label="Komp Contabilidade, início">
+                    <b>K</b>
+                    <span>Komp Contabilidade<small>Komp, a sua contabilidade favorita</small></span>
+                </a>
+
+                <!-- Menu do celular (funciona só com CSS) -->
+                <input
+                    type="checkbox"
+                    id="burger-toggle"
+                    class="burger-toggle"
+                    aria-label="Abrir ou fechar o menu">
+                <label for="burger-toggle" class="burger" aria-hidden="true">
+                    <svg
+                        width="26"
+                        height="26"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round">
+                        <path d="M4 7h16M4 12h16M4 17h16"/>
+                    </svg>
+                </label>
+                <nav class="menu" id="menu">
+                    <a href="#servicos">Serviços</a>
+                    <a href="#momento">Seu momento</a>
+                    <a href="#duvidas">Dúvidas</a>
+                    <a href="#contato">Contato</a>
+                    <a href="#contato" class="btn btn-vinho">Agendar reunião</a>
+                </nav>
+            </div>
+        </header>
+        <main id="inicio">
+
+            <!-- Início -->
+            <section class="hero">
+                <div class="wrap">
+                    <div>
+                        <h1>Contabilidade que cuida do seu negócio</h1>
+                        <p class="lead">Consultoria contábil e tributária em Bady Bassitt-SP. Atendimento próximo, transparente e sem complicação, no escritório ou 100% digital.</p>
+                        <div class="acoes">
+                            <a href="#contato" class="btn btn-ouro">Fale com a gente</a>
+                            <a href="#servicos" class="btn btn-borda">Ver serviços</a>
+                        </div>
+                    </div>
+                    <aside class="ficha" aria-label="Informações de atendimento">
+                        <h3>Atendimento Komp</h3>
+                        <dl>
+                            <div>
+                                <dt>WhatsApp e telefone</dt>
+                                <dd><a href="https://wa.me/5517997043848" target="_blank" rel="noopener noreferrer">(17) 99704-3848</a></dd>
+                            </div>
+                            <div>
+                                <dt>Endereço</dt>
+                                <dd>R. Castro Alves, 1397, Sala 01<br>Centro, Bady Bassitt-SP</dd>
+                            </div>
+                            <div>
+                                <dt>Horário</dt>
+                                <dd>Seg a sex: 9h às 13h e 15h às 18h</dd>
+                            </div>
+                            <div>
+                                <dt>Registro profissional</dt>
+                                <dd>CRC 2SP049106</dd>
+                            </div>
+                        </dl>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- Valores da empresa -->
+            <div class="valores">
+                <div class="wrap">
+                    <ul>
+                        <li>
+                            <h3>Crescimento contínuo</h3>
+                            <p>Indicadores claros para expandir com segurança.</p>
+                        </li>
+                        <li>
+                            <h3>Lucratividade e caixa</h3>
+                            <p>Eficiência tributária e saúde financeira.</p>
+                        </li>
+                        <li>
+                            <h3>Obrigações em dia</h3>
+                            <p>Pontualidade fiscal e zero surpresas no mês.</p>
+                        </li>
+                        <li>
+                            <h3>Blindagem e clareza</h3>
+                            <p>Equilíbrio societário e segurança jurídica.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Serviços -->
+            <section id="servicos">
+                <div class="wrap">
+                    <div class="titulo">
+                        <h2>Assessoria para cada fase da sua empresa</h2>
+                        <p class="lead">Em vez de atendimento impessoal, você tem um escritório no centro de Bady Bassitt que conhece o seu negócio.</p>
+                    </div>
+                    <div class="bento">
+                        <article class="card g destaque">
+                            <div class="icone">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6"/>
+                                </svg>
+                            </div>
+                            <h3>Abertura e legalização de empresas</h3>
+                            <p>Definição da natureza jurídica, contrato social sob medida, escolha estratégica de CNAEs e constituição completa do CNPJ com agilidade e segurança em Bady Bassitt e região.</p>
+                        </article>
+                        <article class="card g">
+                            <div class="icone">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M4 20h16M6 16V10M12 16V5M18 16v-8"/>
+                                </svg>
+                            </div>
+                            <h3>Gestão fiscal e tributária</h3>
+                            <p>Comparativo contínuo entre MEI, Simples Nacional (com otimização de Fator R) e Lucro Presumido, escrituração completa e apuração rigorosa para a menor carga tributária legal.</p>
+                        </article>
+                        <article class="card g">
+                            <div class="icone">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="9" cy="8" r="3.5"/>
+                                    <path
+                                        d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 010 6.4M18 14.8c2 .6 3.2 2.3 3.5 5.2" />
+                                </svg>
+                            </div>
+                            <h3>Departamento pessoal e pró-labore</h3>
+                            <p>Folha de pagamento, admissões, férias, rescisões, eSocial e pró-labore dos sócios, tudo em conformidade trabalhista e previdenciária.</p>
+                        </article>
+                        <article class="card g ouro">
+                            <div class="icone">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M12 3v17M7 20h10M5 7h14M5 7l-2.5 6a2.5 2.5 0 005 0L5 7zM19 7l-2.5 6a2.5 2.5 0 005 0L19 7z" />
+                                </svg>
+                            </div>
+                            <h3>Consultoria contábil estratégica</h3>
+                            <p>Balancetes periódicos, DRE gerencial, distribuição isenta de lucros, desenquadramento de MEI e suporte direto nas decisões do dia a dia.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Em que momento está a sua empresa -->
+            <section id="momento">
+                <div class="wrap">
+                    <div class="momento">
+                        <h2>Em que momento está a sua empresa?</h2>
+
+                        <!-- Abas (funcionam só com CSS) -->
+                        <input type="radio" name="momento" id="m-abrir" class="rad" checked>
+                        <input type="radio" name="momento" id="m-mei" class="rad">
+                        <input type="radio" name="momento" id="m-simples" class="rad">
+                        <input type="radio" name="momento" id="m-presumido" class="rad">
+                        <div class="tabs">
+                            <label for="m-abrir">Abrir CNPJ</label>
+                            <label for="m-mei">MEI</label>
+                            <label for="m-simples">Simples Nacional</label>
+                            <label for="m-presumido">Lucro Presumido</label>
+                        </div>
+                        <div class="paineis">
+                            <div class="painel" id="pn-abrir">
+                                <div>
+                                    <h3>Estruture sua operação com segurança jurídica desde o contrato social.</h3>
+                                    <p>Conduzimos todo o registro na Junta Comercial, Receita Federal e Prefeitura de Bady Bassitt, com o enquadramento tributário mais vantajoso para a sua atividade. Na assessoria anual, não há honorários pela abertura.</p>
+                                    <ul>
+                                        <li>Estudo prévio de viabilidade e escolha dos CNAEs</li>
+                                        <li>Orientação sobre emissão de notas fiscais e pró-labore</li>
+                                        <li>Atendimento presencial no centro ou 100% digital</li>
+                                    </ul>
+                                </div>
+                                <div class="foco">
+                                    <div>
+                                        <strong>Eficiência desde o primeiro dia</strong>
+                                        <p>Redução significativa da carga tributária em comparação à atuação como pessoa física.</p>
+                                    </div>
+                                    <a
+                                        href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Abertura%20de%20CNPJ%20%26%20Estrutura%C3%A7%C3%A3o."
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn btn-vinho">Solicitar estudo personalizado</a>
+                                </div>
+                            </div>
+                            <div class="painel" id="pn-mei">
+                                <div>
+                                    <h3>Mantenha seu MEI em dia ou migre para Microempresa com segurança.</h3>
+                                    <p>Cuidamos da declaração anual (DASN-SIMEI), do controle do limite de faturamento, das notas fiscais e do planejamento da transição para ME sem surpresas tributárias.</p>
+                                    <ul>
+                                        <li>Monitoramento do limite anual de faturamento</li>
+                                        <li>Transição assistida de MEI para Simples Nacional (ME)</li>
+                                        <li>Orientação sobre contratação de funcionário e pró-labore</li>
+                                    </ul>
+                                </div>
+                                <div class="foco">
+                                    <div>
+                                        <strong>Crescimento sem imprevistos</strong>
+                                        <p>Evite o desenquadramento retroativo e multas por excesso de faturamento.</p>
+                                    </div>
+                                    <a
+                                        href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Assessoria%20MEI%20%26%20Desenquadramento."
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn btn-vinho">Solicitar estudo personalizado</a>
+                                </div>
+                            </div>
+                            <div class="painel" id="pn-simples">
+                                <div>
+                                    <h3>Enquadramento preciso no Anexo III e gestão do Fator R.</h3>
+                                    <p>Para empresas de serviços, comércio, saúde e consultoria, alinhar folha de pagamento e faturamento reduz a alíquota efetiva, com total respaldo legal.</p>
+                                    <ul>
+                                        <li>Apuração mensal acompanhada por contador (CRC 2SP049106)</li>
+                                        <li>Distribuição de lucros aos sócios isenta de Imposto de Renda</li>
+                                        <li>Migração sem atritos do seu escritório anterior</li>
+                                    </ul>
+                                </div>
+                                <div class="foco">
+                                    <div>
+                                        <strong>Alíquota inicial a partir de 6%</strong>
+                                        <p>Revisão periódica para evitar recolhimentos indevidos ao longo do ano.</p>
+                                    </div>
+                                    <a
+                                        href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Planejamento%20Tribut%C3%A1rio%20%28Simples%20Nacional%29."
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn btn-vinho">Solicitar estudo personalizado</a>
+                                </div>
+                            </div>
+                            <div class="painel" id="pn-presumido">
+                                <div>
+                                    <h3>Previsibilidade fiscal e relatórios gerenciais para operações consolidadas.</h3>
+                                    <p>Empresas com margens elevadas ou clínicas elegíveis à equiparação hospitalar encontram no Lucro Presumido uma estrutura tributária competitiva e transparente.</p>
+                                    <ul>
+                                        <li>Apuração de IRPJ, CSLL, PIS, COFINS e ISS</li>
+                                        <li>DRE e balancetes periódicos</li>
+                                        <li>Estudo comparativo anual entre regimes tributários</li>
+                                    </ul>
+                                </div>
+                                <div class="foco">
+                                    <div>
+                                        <strong>Governança e previsibilidade</strong>
+                                        <p>Segurança documental e clareza contábil para expandir o patrimônio.</p>
+                                    </div>
+                                    <a
+                                        href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Assessoria%20Lucro%20Presumido."
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn btn-vinho">Solicitar estudo personalizado</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Credenciais -->
+            <section class="cred" aria-label="Credenciais e atendimento">
+                <div class="wrap">
+                    <ul>
+                        <li>
+                            <svg
+                                width="40"
+                                height="40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M12 3l8 3.5v5.5c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6.5L12 3zM9 12l2 2 4-4" />
+                            </svg>
+                            <h3>Registro no CRC</h3>
+                            <p>Contabilidade registrada sob o CRC 2SP049106.</p>
+                        </li>
+                        <li>
+                            <svg
+                                width="40"
+                                height="40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/>
+                                <circle cx="12" cy="10" r="2.2"/>
+                            </svg>
+                            <h3>Atendimento no centro</h3>
+                            <p>R. Castro Alves, 1397, Sala 01, Bady Bassitt-SP.</p>
+                        </li>
+                        <li>
+                            <svg
+                                width="40"
+                                height="40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="6" y="3" width="12" height="18" rx="2"/>
+                                <path d="M10 6h4M12 17.5h.01"/>
+                            </svg>
+                            <h3>Atendimento direto</h3>
+                            <p>Seg a sex: 9h às 13h e 15h às 18h.<br><a href="https://wa.me/5517997043848" target="_blank" rel="noopener noreferrer">(17) 99704-3848</a></p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="duvidas">
+                <div class="wrap">
+                    <div class="titulo">
+                        <h2>Perguntas frequentes</h2>
+                    </div>
+                    <div class="faq">
+                        <details>
+                            <summary>Como funciona a migração do meu escritório contábil atual para a Komp?</summary>
+                            <p>A transição pode ser feita em qualquer mês do ano sem interromper sua empresa. Nossa equipe contata a contabilidade anterior para pedir toda a documentação fiscal, balanços e credenciais de forma organizada e segura.</p>
+                        </details>
+                        <details>
+                            <summary>Como funciona a isenção de honorários na abertura de CNPJ?</summary>
+                            <p>Ao contratar o plano anual de assessoria contábil, você não paga honorários pela elaboração do contrato social e registro da empresa. Os únicos custos são as taxas oficiais da Junta Comercial, da Prefeitura e o Certificado Digital.</p>
+                        </details>
+                        <details>
+                            <summary>Posso ser atendido presencialmente em Bady Bassitt ou de forma digital?</summary>
+                            <p>Você escolhe. O escritório fica no centro de Bady Bassitt-SP (R. Castro Alves, 1397, Sala 01), de segunda a sexta, das 9h às 13h e das 15h às 18h. Também atendemos por WhatsApp e videoconferência.</p>
+                        </details>
+                        <details>
+                            <summary>Quando vale a pena migrar de MEI para Microempresa (Simples Nacional)?</summary>
+                            <p>Quando o faturamento se aproxima do limite anual do MEI, quando é preciso contratar mais funcionários, incluir sócios ou exercer atividades não permitidas no MEI. Fazemos o desenquadramento planejado para evitar multas retroativas.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contato" id="contato">
+                <div class="wrap">
+                    <div>
+                        <h2>Solicite uma conversa com nossa equipe</h2>
+                        <p class="lead">Compartilhe brevemente o momento da sua empresa. Retornaremos com atenção individualizada para apresentar a melhor estrutura contábil e tributária.</p>
+                        <div class="canais">
+                            <a
+                                class="canal"
+                                href="https://wa.me/5517997043848?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Komp%20Contabilidade."
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    aria-hidden="true">
+                                    <path
+                                        d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zm4.6 12.4c-.2.5-1 .9-1.4 1-.4 0-.8.1-1.3-.1a11 11 0 01-1.2-.4c-2-.9-3.3-2.9-3.4-3-.1-.1-.8-1.1-.8-2s.5-1.4.7-1.6c.2-.2.4-.2.5-.2h.4c.1 0 .3 0 .4.3l.6 1.4c.1.1.1.2 0 .3l-.3.4-.3.3c-.1.1-.2.2-.1.4.1.2.5.9 1.2 1.4.8.7 1.4.9 1.6 1 .2.1.3.1.4-.1l.6-.7c.1-.2.3-.2.4-.1l1.4.7c.2.1.3.1.3.2 0 .2 0 .6-.1 1z" />
+                                </svg>
+                                <b>WhatsApp</b>
+                                <span>(17) 99704-3848</span>
+                                <em>Enviar mensagem →</em>
+                            </a>
+                            <a
+                                class="canal"
+                                href="https://www.instagram.com/komp_contabilidade/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    aria-hidden="true">
+                                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+                                </svg>
+                                <b>Instagram</b>
+                                <span>@komp_contabilidade</span>
+                                <em>Acessar conta →</em>
+                            </a>
+
+                            <!-- Caixa do e-mail -->
+                            <a class="canal" href="mailto:kompcontabilidade@hotmail.com">
+                                <svg
+                                    width="32"
+                                    height="32"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    aria-hidden="true">
+                                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                    <path d="M3 7l9 6 9-6"/>
+                                </svg>
+                                <b>E-mail</b>
+                                <span>kompcontabilidade@hotmail.com</span>
+                                <em>Enviar e-mail →</em>
+                            </a>
+                        </div>
+                        <div class="dados">
+                            <p><b>Endereço</b>R. Castro Alves, 1397, Sala 01, Bady Bassitt-SP</p>
+                            <p><b>Horário</b>Seg a sex: 9h às 13h e 15h às 18h</p>
+                        </div>
+                    </div>
+                    <div class="atalhos">
+                        <h3>Sobre o que você quer falar?</h3>
+                        <p>Escolha o assunto e o WhatsApp abre com a mensagem pronta para a nossa equipe.</p>
+                        <a
+                            class="assunto"
+                            href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Abertura%20de%20CNPJ%20%26%20Estrutura%C3%A7%C3%A3o."
+                            target="_blank"
+                            rel="noopener noreferrer"><span>Abertura de CNPJ &amp; Estruturação</span><em>→</em></a>
+                        <a
+                            class="assunto"
+                            href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Assessoria%20MEI%20%26%20Desenquadramento."
+                            target="_blank"
+                            rel="noopener noreferrer"><span>Assessoria MEI &amp; Desenquadramento</span><em>→</em></a>
+                        <a
+                            class="assunto"
+                            href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Planejamento%20Tribut%C3%A1rio%20%28Simples%20Nacional%29."
+                            target="_blank"
+                            rel="noopener noreferrer"><span>Planejamento Tributário (Simples Nacional)</span><em>→</em></a>
+                        <a
+                            class="assunto"
+                            href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Assessoria%20Lucro%20Presumido."
+                            target="_blank"
+                            rel="noopener noreferrer"><span>Assessoria Lucro Presumido</span><em>→</em></a>
+                        <a
+                            class="assunto"
+                            href="https://wa.me/5517997043848?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Komp%20Contabilidade%20e%20gostaria%20de%20falar%20sobre%3A%20Migra%C3%A7%C3%A3o%20de%20Contabilidade."
+                            target="_blank"
+                            rel="noopener noreferrer"><span>Migração de Contabilidade</span><em>→</em></a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap">
+                <a href="#inicio" class="logo">
+                    <b>K</b>
+                    <span>Komp Contabilidade<small>Komp, a sua contabilidade favorita</small></span>
+                </a>
+                <p>CRC 2SP049106 · R. Castro Alves, 1397, Sala 01, Bady Bassitt-SP</p>
+                <p>&copy; 2026 Komp Contabilidade. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+        <a
+            class="zap"
+            href="https://wa.me/5517997043848?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Komp%20Contabilidade."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Fale pelo WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                    d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zm4.6 12.4c-.2.5-1 .9-1.4 1-.4 0-.8.1-1.3-.1a11 11 0 01-1.2-.4c-2-.9-3.3-2.9-3.4-3-.1-.1-.8-1.1-.8-2s.5-1.4.7-1.6c.2-.2.4-.2.5-.2h.4c.1 0 .3 0 .4.3l.6 1.4c.1.1.1.2 0 .3l-.3.4-.3.3c-.1.1-.2.2-.1.4.1.2.5.9 1.2 1.4.8.7 1.4.9 1.6 1 .2.1.3.1.4-.1l.6-.7c.1-.2.3-.2.4-.1l1.4.7c.2.1.3.1.3.2 0 .2 0 .6-.1 1z" />
+            </svg>
+            <span>(17) 99704-3848</span>
+        </a>
+    </body>
+</html>
